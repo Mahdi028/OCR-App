@@ -27,15 +27,7 @@ class PaddleEngine:
             use_doc_unwarping=False,
             use_textline_orientation=True
         )
-        try:
-            self._ocr = PaddleOCR(enable_mkldnn=False, **kwargs)
-        except Exception:
-            # older parameter names
-            try:
-                self._ocr = PaddleOCR(det_model_dir=None, rec_model_dir=None,
-                                     lang="ar", show_log=False, **{})
-            except Exception:
-                self._ocr = PaddleOCR(lang="ar")
+        self._ocr = PaddleOCR(**kwargs)
         self._ready = True
 
     @classmethod
