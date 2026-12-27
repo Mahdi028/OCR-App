@@ -16,6 +16,3 @@ pytesseract>=0.3.10
 # Optional local engines (heavy; install only if running locally)
 paddleocr>=2.7
 paddlepaddle>=2.5
-
-# Dev / test
-pytest>=7.4
